@@ -1,0 +1,9 @@
+CREATE TABLE contas (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    cpf VARCHAR(14) NOT NULL,
+    agencia VARCHAR(10) NOT NULL,
+    numero_conta VARCHAR(20) NOT NULL UNIQUE,
+    saldo DECIMAL(19,2) NOT NULL,
+    status VARCHAR(20) NOT NULL,
+    PRIMARY KEY (id)
+);
